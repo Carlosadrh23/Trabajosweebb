@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MTG - Contador de vida</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <h1>Magic: The Gathering</h1>
+    <p class="subtitulo">Contador de vida · 2 jugadores</p>
+
+    <section class="jugadores">
+      <article class="jugador" id="jugador1">
+        <h2>Jugador 1</h2>
+        <p class="vida" id="vida-jugador1" aria-live="polite">20</p>
+        <div class="botones">
+          <button type="button" class="btn restar" id="restar-jugador1" aria-label="Restar 1 punto al jugador 1">−</button>
+          <button type="button" class="btn sumar" id="sumar-jugador1" aria-label="Sumar 1 punto al jugador 1">+</button>
+        </div>
+      </article>
+
+      <article class="jugador" id="jugador2">
+        <h2>Jugador 2</h2>
+        <p class="vida" id="vida-jugador2" aria-live="polite">20</p>
+        <div class="botones">
+          <button type="button" class="btn restar" id="restar-jugador2" aria-label="Restar 1 punto al jugador 2">−</button>
+          <button type="button" class="btn sumar" id="sumar-jugador2" aria-label="Sumar 1 punto al jugador 2">+</button>
+        </div>
+      </article>
+    </section>
+
+    <button type="button" class="btn reiniciar" id="reiniciar">Reiniciar</button>
+  </main>
+
+  <script src="vida.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
